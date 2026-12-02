@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 265" width="960" height="265" role="img" aria-label="Cannis Nikitha GitHub Arcade Hero">
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(0,255,157,0.06)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ff9d"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#00d68f"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff9d"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="15%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="92%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neon" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="960" height="265" rx="18" fill="#000000"/>
+  <rect width="960" height="265" rx="18" fill="url(#grid)"/>
+  <rect width="960" height="265" rx="18" fill="url(#glow1)"/>
+  <rect width="960" height="265" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="958" height="263" rx="17" fill="none" stroke="#00ff9d" stroke-opacity="0.24" stroke-width="1.5"/>
+
+  <!-- Avatar Ring -->
+  <g transform="translate(106, 132)">
+    <circle r="72" fill="url(#ringGrad)" filter="url(#neon)" opacity="0.45"/>
+    <circle r="70" fill="url(#ringGrad)"/>
+    <circle r="64" fill="#0a0c10"/>
+    <text x="0" y="12" text-anchor="middle" fill="#00ff9d" font-family="'Courier New', Consolas, monospace" font-weight="700" font-size="36" letter-spacing="2" filter="url(#neon)">CN</text>
+  </g>
+
+  <!-- Title & Bio -->
+  <g transform="translate(212, 62)">
+    <text x="0" y="0" fill="url(#nameGrad)" font-family="'Courier New', Consolas, monospace" font-weight="700" font-size="34" letter-spacing="1.5">CANNIS NIKITHA</text>
+    <text x="0" y="28" fill="#8b95a7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15">@cannis-nikitha</text>
+    <text x="0" y="58" fill="#8b95a7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15">Full-Stack Developer turning ideas into impactful projects: from</text>
+    <text x="0" y="80" fill="#8b95a7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15">cinema review sites to explainable-AI and computer vision.</text>
+  </g>
+
+  <!-- Chips -->
+  <g transform="translate(212, 182)">
+    <rect x="0" y="0" width="430" height="30" rx="15" fill="#0a0c10" stroke="#1b2230"/>
+    <text x="16" y="20" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5">🎓 M.Sc Software Systems · PSG College of Technology (2024–2029)</text>
+
+    <rect x="440" y="0" width="118" height="30" rx="15" fill="#0a0c10" stroke="#1b2230"/>
+    <text x="456" y="20" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5">📍 Coimbatore</text>
+
+    <rect x="568" y="0" width="156" height="30" rx="15" fill="#0a0c10" stroke="#1b2230"/>
+    <text x="584" y="20" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5">💻 Full-Stack Developer</text>
+  </g>
+
+  <!-- Corner Arcade Tag -->
+  <text x="934" y="30" text-anchor="end" fill="#00ff9d" fill-opacity="0.7" font-family="'Courier New', Consolas, monospace" font-weight="700" font-size="11">PLAYER 1 · READY</text>
+</svg>

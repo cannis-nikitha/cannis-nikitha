@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="960" height="64" role="img" aria-label="Tech Seen in Repos">
+  <rect width="960" height="64" fill="#000000" rx="8"/>
+  <g transform="translate(0, 10)">
+    <rect width="138" height="42" rx="8" fill="#0a0c10" stroke="#1b2230"/>
+    <rect width="4" height="42" rx="2" fill="#00ff9d"/>
+    <text x="20" y="26" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-weight="500" font-size="14">JavaScript</text>
+  </g>
+  <g transform="translate(152, 10)">
+    <rect width="96" height="42" rx="8" fill="#0a0c10" stroke="#1b2230"/>
+    <rect width="4" height="42" rx="2" fill="#00ff9d"/>
+    <text x="20" y="26" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-weight="500" font-size="14">React</text>
+  </g>
+  <g transform="translate(262, 10)">
+    <rect width="158" height="42" rx="8" fill="#0a0c10" stroke="#1b2230"/>
+    <rect width="4" height="42" rx="2" fill="#00ff9d"/>
+    <text x="20" y="26" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-weight="500" font-size="14">Tailwind CSS</text>
+  </g>
+  <g transform="translate(434, 10)">
+    <rect width="98" height="42" rx="8" fill="#0a0c10" stroke="#1b2230"/>
+    <rect width="4" height="42" rx="2" fill="#00ff9d"/>
+    <text x="20" y="26" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-weight="500" font-size="14">Python</text>
+  </g>
+  <g transform="translate(546, 10)">
+    <rect width="96" height="42" rx="8" fill="#0a0c10" stroke="#1b2230"/>
+    <rect width="4" height="42" rx="2" fill="#00ff9d"/>
+    <text x="20" y="26" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-weight="500" font-size="14">Java</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 148" width="468" height="148" role="img" aria-label="CineScope">
+  <rect width="468" height="148" rx="14" fill="#0a0c10"/>
+  <rect x="1" y="1" width="466" height="146" rx="13" fill="none" stroke="#00ff9d" stroke-opacity="0.24" stroke-width="1.2"/>
+  <text x="22" y="34" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-weight="700" font-size="17">CineScope</text>
+  <text x="22" y="62" fill="#8b95a7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5">A cinema reviewing website.</text>
+  <circle cx="27" cy="124" r="5" fill="#f1e05a"/>
+  <text x="39" y="128" fill="#8b95a7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5">JavaScript</text>
+  <text x="446" y="128" text-anchor="end" fill="#00ff9d" font-family="'Courier New', Consolas, monospace" font-size="11">OPEN REPO ▶</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 86" width="960" height="86" role="img" aria-label="Pair Extraordinaire Achievement">
+  <rect width="960" height="86" rx="14" fill="#0a0c10"/>
+  <rect x="1" y="1" width="958" height="84" rx="13" fill="none" stroke="#00ff9d" stroke-opacity="0.24" stroke-width="1.2"/>
+  <text x="28" y="54" font-size="34">🤝</text>
+  <text x="82" y="38" fill="#eef2f7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-weight="700" font-size="16">Pair Extraordinaire</text>
+  <text x="82" y="61" fill="#8b95a7" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5">Earned on GitHub for co-authored, merged pull requests.</text>
+</svg>
